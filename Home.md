@@ -17,7 +17,7 @@
             <td class="s2" dir="ltr">When the patient clicks on &#39;Get Started&#39; button</td>
             <td class="s2" dir="ltr">It should redirect patient to the onboarding flow.</td>
             <td class="s2" dir="ltr"></td>
-            <td class="s2" dir="ltr"><input type="checkbox" id="vehicle1" name="vehicle1" value="Bike"></td>
+            <td class="s2" dir="ltr">[ ]</td>
         </tr>
         <tr style="height: 49px">
             <td class="s1" dir="ltr">2</td>
